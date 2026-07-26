@@ -1,0 +1,19 @@
+name: tmsi-cspl-cmdc-nemo
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12.3
+  - pip
+  - ffmpeg
+  - libsndfile
+  - pip:
+      - torch==2.10.0
+      - torchaudio==2.10.0
+      - triton==3.6.0
+      - "nemo_toolkit[asr]==2.7.2"
+      - hydra-core==1.3.2
+      - numpy==2.3.2
+      - pandas==3.0.1
+      - soundfile==0.13.1
+      - librosa==0.11.0

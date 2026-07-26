@@ -1,0 +1,18 @@
+name: tmsi-cspl
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12.3
+  - pip
+  - ffmpeg
+  - libsndfile
+  - pip:
+      - torch==2.10.0
+      - numpy==2.3.2
+      - pandas==3.0.1
+      - scikit-learn==1.8.0
+      - scipy==1.17.0
+      - soundfile==0.13.1
+      - librosa==0.11.0
+      - omegaconf==1.4.1
